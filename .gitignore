@@ -1,1 +1,8 @@
-.obsidian/
+# Un-ignore the folder so Git looks inside it
+!.obsidian/
+
+# Ignore everything inside the folder
+.obsidian/*
+
+# Un-ignore the specific file you want to track
+!.obsidian/app.json
